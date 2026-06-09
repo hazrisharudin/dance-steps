@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="device_button_event" id="~J2T/0(6=tB4cpFb?{]W" x="0" y="0"><field name="NAME">Button.A</field><statement name="HANDLER"><block type="controls_repeat_ext" id="_*)^4v4Qh~M$2pnd_Th~"><value name="TIMES"><shadow type="math_whole_number" id="@q;_m}iZ}c$_Z|+FI*;e"><field name="NUM">4</field></shadow></value><statement name="DO"><block type="device_show_leds" id="6gl37G0j#*]2IdITLfwm"><field name="LEDS">`
+        . . # . . 
+        . # . . . 
+        # # # # # 
+        . # . . . 
+        . . # . .
+        `</field><next><block type="device_pause" id="C]f*PS5UXRsy=w?TSxHg"><value name="pause"><shadow type="timePicker" id="fNhQlxzA`Kk8I.|6zp[S"><field name="ms">1000</field></shadow></value><next><block type="device_show_leds" id="1sa1XeMgJvqon_H6=8%2"><field name="LEDS">`
+        . . # . . 
+        . . . # . 
+        # # # # # 
+        . . . # . 
+        . . # . .
+        `</field><next><block type="device_pause" id="_QCPGL%+091G)f~.Z|mq"><value name="pause"><shadow type="timePicker" id="hfN|]9dMDIItDR!$JM%2"><field name="ms">1000</field></shadow></value><next><block type="device_show_leds" id=";;%$5;JCjDi9(nm9s3[*"><field name="LEDS">`
+        . . # . . 
+        . # # # . 
+        # . # . # 
+        . . # . . 
+        . . # . .
+        `</field><next><block type="device_pause" id="LY.KB#G0wTp|TV$cZsr!"><value name="pause"><shadow type="timePicker" id="t{_73Z5_w~CH{D.k{P/l"><field name="ms">1000</field></shadow></value><next><block type="device_show_leds" id="P*Jg}EWx5h/M/Fz7.D;s"><field name="LEDS">`
+        . . # . . 
+        . . # . . 
+        # . # . # 
+        . # # # . 
+        . . # . .
+        `</field><next><block type="device_pause" id="1ADg;VH+=8!PexS[VjqO"><value name="pause"><shadow type="timePicker" id="7.2S{:{;eaF,-r+LT+Vn"><field name="ms">1000</field></shadow></value></block></next></block></next></block></next></block></next></block></next></block></next></block></next></block></statement><next><block type="device_clear_display" id="D4IHWo;wn!JfMUN1_!Z-"></block></next></block></statement></block></xml>
